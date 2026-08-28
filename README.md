@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Rafael 👋
 
-<!--
-**Rafael-Lima312/Rafael-Lima312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Science and Technology undergraduate at UFBA and a Systems Development student at SENAI Bahia.
 
-Here are some ideas to get you started:
+I'm currently focused on software development, programming logic, and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+
+- Python
+- Java (learning)
+- SQL (basic)
+- Git and GitHub
+
+## Currently learning
+
+- Object-Oriented Programming
+- Java
+- Software Development
+
+## Interests
+
+- Software Development
+- Application Development
+- Problem Solving
